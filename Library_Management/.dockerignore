@@ -1,0 +1,12 @@
+target/
+logs/
+.mvn/
+.git
+.gitignore
+*.md
+*.env
+node_modules
+**/node_modules
+**/.idea
+*.iml
+/.vscode
